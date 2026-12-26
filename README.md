@@ -9,32 +9,20 @@ I build web, mobile and desktop applications with an emphasis on maintainable ar
 
 ## Featured projects
 
-### 💳 Payment services — Java & Spring Boot
+### 💳 Payment Integration System | Java & Spring Boot
 
-Two backend services designed around separation of responsibilities: request validation and payment provider integration.
+**Microservices architecture · REST APIs · Secure payment validation · Stripe Checkout**
 
-#### 1. [Payment Validation Service](https://github.com/BSK-202/payment-validation-service)
+An eight-week software engineering training project exploring a modular payment integration system, with separate services for validating merchant payment requests and communicating with Stripe.
 
-REST API for validating incoming payment requests before payment processing.
+| Microservice | Responsibilities | Repository |
+| :--- | :--- | :--- |
+| **Payment Validation Service** | HMAC-SHA256 authentication, Spring Security filters, configurable business validators, centralized error handling and duplicate transaction checks using Spring Data JPA (database feature branch). | [View project](https://github.com/BSK-202/payment-validation-service) |
+| **Stripe Provider Service** | Checkout Session REST endpoint, request models and dedicated Stripe client/HTTP layer; training scope includes RestClient integration and webhook processing. | [View project](https://github.com/BSK-202/stripe-provider-service) |
 
-- Configurable business validation rules, resolved through Spring dependency injection.
-- HMAC-SHA256 authentication components and Spring Security integration.
-- Structured request models, exception handling and unit test sources.
-- Designed to delegate payment processing to a separate provider service.
+**Week 1–8 scope:** Spring Boot fundamentals and payment architecture; secure REST APIs; validator framework; database persistence and duplicate checks; Stripe Checkout, webhook security and asynchronous processing; rule caching, Redis, inter-service integration, AWS, Resilience4j and Eureka.
 
-**Stack:** Java 17 · Spring Boot · Spring Security · Maven · JUnit
-
-#### 2. [Stripe Provider Service](https://github.com/BSK-202/stripe-provider-service)
-
-Dedicated backend service for integrating Stripe Checkout Sessions through an isolated provider client.
-
-- REST endpoint for creating checkout sessions.
-- Service layer, Stripe client and HTTP integration.
-- Environment-specific configuration and separation of provider-specific logic.
-
-**Stack:** Java 17 · Spring Boot · REST APIs · Maven · Stripe
-
-> These services illustrate a modular payment architecture. Integration between the services is planned and remains in development.
+**Implementation status:** validation/security code is present, with database integration on a feature branch. The Stripe repository contains the initial provider structure; the HTTP call is still a stub. Advanced integration topics above represent training scope, not claims of a deployed end-to-end payment system.
 
 ### Other featured projects
 
