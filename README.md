@@ -1,8 +1,8 @@
 # Hi, I'm Ikrame Baskane 👋
 
-**Software Engineer · Full-Stack Developer · Software Architecture & Systems Integration**
+**Software Engineer · Java & Spring Boot Backend Developer · Microservices · AI-Assisted Development**
 
-I build web, mobile and desktop applications with an emphasis on maintainable architecture, reliable APIs and real-world use cases. I'm currently exploring cloud technologies, distributed systems and scalable software design.
+I design and build backend services and REST APIs with Java, Spring Boot and microservices architecture, focusing on secure, reliable and maintainable software. I use artificial intelligence to support software development, problem-solving and automation, and explore practical AI integrations to deliver real-world applications.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Ikrame%20Baskane-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ikrame-baskane-781629279/)
 [![GitHub](https://img.shields.io/badge/GitHub-BSK--202-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/BSK-202)
