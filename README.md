@@ -9,6 +9,35 @@ I build web, mobile and desktop applications with an emphasis on maintainable ar
 
 ## Featured projects
 
+### 💳 Payment services — Java & Spring Boot
+
+Two backend services designed around separation of responsibilities: request validation and payment provider integration.
+
+#### 1. [Payment Validation Service](https://github.com/BSK-202/payment-validation-service)
+
+REST API for validating incoming payment requests before payment processing.
+
+- Configurable business validation rules, resolved through Spring dependency injection.
+- HMAC-SHA256 authentication components and Spring Security integration.
+- Structured request models, exception handling and unit test sources.
+- Designed to delegate payment processing to a separate provider service.
+
+**Stack:** Java 17 · Spring Boot · Spring Security · Maven · JUnit
+
+#### 2. [Stripe Provider Service](https://github.com/BSK-202/stripe-provider-service)
+
+Dedicated backend service for integrating Stripe Checkout Sessions through an isolated provider client.
+
+- REST endpoint for creating checkout sessions.
+- Service layer, Stripe client and HTTP integration.
+- Environment-specific configuration and separation of provider-specific logic.
+
+**Stack:** Java 17 · Spring Boot · REST APIs · Maven · Stripe
+
+> These services illustrate a modular payment architecture. Integration between the services is planned and remains in development.
+
+### Other featured projects
+
 | Project | What it does | Tech stack |
 | :--- | :--- | :--- |
 | [**SchoolTracker**](https://github.com/BSK-202/schooltracker_BSK) | Real-time school transport tracking with a web dashboard and mobile apps for parents and drivers. | NestJS · Next.js · React Native · PostgreSQL/PostGIS · Socket.IO |
