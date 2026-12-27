@@ -29,7 +29,7 @@ An eight-week software engineering training project exploring a modular payment 
 | Project | What it does | Tech stack |
 | :--- | :--- | :--- |
 | [**SchoolTracker**](https://github.com/BSK-202/schooltracker_BSK) | Real-time school transport tracking with a web dashboard and mobile apps for parents and drivers. | NestJS · Next.js · React Native · PostgreSQL/PostGIS · Socket.IO |
-| [**Bazart**](https://github.com/BSK-202/bazart) | Online marketplace and auction platform for rare and collectible objects, including image authenticity analysis. | Spring Boot · Angular · PostgreSQL · Flask |
+| [**Bazart**](https://github.com/BSK-202/bazart) | Online marketplace and auction platform for rare and collectible objects, with a standalone AI-generated-image detection prototype. | Spring Boot · Angular · PostgreSQL · Flask |
 | [**Projet Water**](https://github.com/BSK-202/Projet_Water) | Mobile platform for monitoring household water consumption, processing invoices and encouraging sustainable habits. | Flutter · Dart · Flask · PostgreSQL |
 | [**SkillBridge**](https://github.com/BSK-202/cours-platform) | Online learning prototype with course and lesson management, live sessions and role-based access. | Next.js · TypeScript · Prisma · PostgreSQL |
 | [**Intelligent Complaint Management**](https://github.com/BSK-202/Syst-me-de-Gestion-Automatis-e-des-R-clamations-Clients) | AI-assisted complaint classification, vector search, automated responses and human escalation. | n8n · Gemini · PostgreSQL/pgvector · Notion |
