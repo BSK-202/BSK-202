@@ -47,6 +47,12 @@ flowchart LR
 
 **Technologies:** Java 17, Spring Boot, Spring RestClient, Stripe API, Maven, Lombok.
 
+**Screenshot — Stripe Checkout (test environment)**
+
+![Stripe-hosted Checkout page in test mode showing the currency options and payment form](assets/stripe-checkout-test.png)
+
+*The screenshot demonstrates the hosted checkout interface in test mode, not a completed payment or a production transaction.*
+
 **Implementation scope:** The provider's outgoing HTTP request is implemented in the integration branch. End-to-end integration with the validation service, webhook processing and production deployment are not demonstrated. The wider eight-week training scope also covers caching, Redis, inter-service communication, AWS, resilience and service discovery.
 
 ## Other projects
