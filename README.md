@@ -9,7 +9,7 @@ I design and build backend services, secure REST APIs and modular applications. 
 
 ## Public project portfolio
 
-This page presents my projects, technologies, architecture and implementation scope without publishing their source code here. Access to the underlying repositories is managed separately.
+This page presents my projects, technologies, architecture and implementation scope without publishing their source code here. The payment project is presented as a standalone case study; links to the other public source repositories are included below.
 
 ## Featured project: Payment Integration System
 
@@ -51,7 +51,7 @@ flowchart LR
 
 ## Other projects
 
-### Bazart
+### [Bazart](https://github.com/BSK-202/bazart)
 
 A team-built full-stack marketplace for rare and collectible objects, with catalogue, listings, auctions, user interactions and administrative moderation.
 
@@ -59,7 +59,7 @@ A team-built full-stack marketplace for rare and collectible objects, with catal
 
 **Technologies:** Java, Spring Boot, Spring Security, Spring Data JPA, Angular, TypeScript, PostgreSQL, Flask, JUnit.
 
-### SchoolTracker
+### [SchoolTracker](https://github.com/BSK-202/schooltracker_BSK)
 
 A school transport management platform combining an administration dashboard, parent/driver mobile interfaces and real-time bus tracking.
 
@@ -67,7 +67,7 @@ A school transport management platform combining an administration dashboard, pa
 
 **Technologies:** NestJS, Next.js, React Native, Expo, TypeScript, PostgreSQL/PostGIS, Socket.IO.
 
-### Projet Water
+### [Projet Water](https://github.com/BSK-202/Projet_Water)
 
 A mobile application encouraging responsible household water consumption through tracking, invoice analysis, challenges and gamification.
 
@@ -75,7 +75,7 @@ A mobile application encouraging responsible household water consumption through
 
 **Technologies:** Flutter, Dart, Python, Flask, PostgreSQL, Firebase.
 
-### SkillBridge
+### [SkillBridge](https://github.com/BSK-202/cours-platform)
 
 A five-day full-stack technical-assessment prototype for teachers to manage courses and lessons and for students to consult published content and live sessions.
 
@@ -83,7 +83,7 @@ A five-day full-stack technical-assessment prototype for teachers to manage cour
 
 **Technologies:** Next.js, React, TypeScript, Prisma, PostgreSQL, Zod, Vitest. The repository contains 104 unit test cases.
 
-### Intelligent Complaint Management
+### [Intelligent Complaint Management](https://github.com/BSK-202/Syst-me-de-Gestion-Automatis-e-des-R-clamations-Clients)
 
 A prototype that classifies customer complaints, retrieves similar cases and routes requests to automatic responses or human review.
 
@@ -91,7 +91,7 @@ A prototype that classifies customer complaints, retrieves similar cases and rou
 
 **Technologies:** n8n, Gemini, PostgreSQL/pgvector, Notion, Telegram.
 
-### Hotel Inventory App
+### [Hotel Inventory App](https://github.com/BSK-202/hotel-management-system)
 
 An Angular learning prototype for presenting room inventory, availability, filters and parent-child component interactions. Uses local sample data; no reservation backend is implemented.
 
