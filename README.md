@@ -2,50 +2,113 @@
 
 **Software Engineer · Java & Spring Boot Backend Developer · Microservices · AI-Assisted Development**
 
-I design and build backend services and REST APIs with Java, Spring Boot and microservices architecture, focusing on secure, reliable and maintainable software. I use artificial intelligence to support software development, problem-solving and automation, and explore practical AI integrations to deliver real-world applications.
+I design and build backend services, secure REST APIs and modular applications. I am especially interested in payment systems, distributed architecture, software quality and practical AI integration.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Ikrame%20Baskane-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ikrame-baskane-781629279/)
 [![GitHub](https://img.shields.io/badge/GitHub-BSK--202-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/BSK-202)
 
-## Featured projects
+## Public project portfolio
 
-### 💳 Payment Integration System | Java & Spring Boot
+This page presents my projects, technologies, architecture and implementation scope without publishing their source code here. Access to the underlying repositories is managed separately.
 
-**Microservices architecture · REST APIs · Secure payment validation · Stripe Checkout**
+## Featured project: Payment Integration System
 
-An eight-week software engineering training project exploring a modular payment integration system, with separate services for validating merchant payment requests and communicating with Stripe.
+**Java 17 · Spring Boot · REST APIs · Microservices · Spring Security · Stripe Checkout**
 
-| Microservice | Responsibilities | Repository |
-| :--- | :--- | :--- |
-| **Payment Validation Service** | HMAC-SHA256 authentication, Spring Security filters, configurable business validators, centralized error handling and duplicate transaction checks using Spring Data JPA (database feature branch). | [View project](https://github.com/BSK-202/payment-validation-service) |
-| **Stripe Provider Service** | Checkout Session REST endpoint, request models and dedicated Stripe client/HTTP layer; training scope includes RestClient integration and webhook processing. | [View project](https://github.com/BSK-202/stripe-provider-service) |
+Practical software engineering training with Hulkhire Tech (weeks 1–8). The system separates merchant request authentication and business validation from payment-provider communication.
 
-**Week 1–8 scope:** Spring Boot fundamentals and payment architecture; secure REST APIs; validator framework; database persistence and duplicate checks; Stripe Checkout, webhook security and asynchronous processing; rule caching, Redis, inter-service integration, AWS, Resilience4j and Eureka.
+```mermaid
+flowchart LR
+    M[Merchant application] --> V[Payment Validation Service]
+    V --> A[Authentication and business validation]
+    V -. planned service integration .-> P[Stripe Provider Service]
+    P --> S[Stripe Checkout API]
+```
 
-**Implementation status:** validation/security code is present, with database integration on a feature branch. The Stripe repository contains the initial provider structure; the HTTP call is still a stub. Advanced integration topics above represent training scope, not claims of a deployed end-to-end payment system.
+### Payment Validation Service
 
-### Other featured projects
+**Purpose:** Validate merchant payment requests and return consistent responses before payment-provider integration.
 
-| Project | What it does | Tech stack |
-| :--- | :--- | :--- |
-| [**SchoolTracker**](https://github.com/BSK-202/schooltracker_BSK) | Real-time school transport tracking with a web dashboard and mobile apps for parents and drivers. | NestJS · Next.js · React Native · PostgreSQL/PostGIS · Socket.IO |
-| [**Bazart**](https://github.com/BSK-202/bazart) | Online marketplace and auction platform for rare and collectible objects, with a standalone AI-generated-image detection prototype. | Spring Boot · Angular · PostgreSQL · Flask |
-| [**Projet Water**](https://github.com/BSK-202/Projet_Water) | Mobile platform for monitoring household water consumption, processing invoices and encouraging sustainable habits. | Flutter · Dart · Flask · PostgreSQL |
-| [**SkillBridge**](https://github.com/BSK-202/cours-platform) | Online learning prototype with course and lesson management, live sessions and role-based access. | Next.js · TypeScript · Prisma · PostgreSQL |
-| [**Intelligent Complaint Management**](https://github.com/BSK-202/Syst-me-de-Gestion-Automatis-e-des-R-clamations-Clients) | AI-assisted complaint classification, vector search, automated responses and human escalation. | n8n · Gemini · PostgreSQL/pgvector · Notion |
+- Versioned REST API for payment requests.
+- HMAC-SHA256 authentication and Spring Security.
+- Configurable business-rule validators with centralized error codes and exception handling.
+- Database integration, duplicate transaction checks and JPA persistence on a dedicated feature branch.
 
-### More projects
+**Technologies:** Java 17, Spring Boot, Spring Security, HMAC-SHA256, Maven, JUnit, Spring Data JPA and MySQL (database feature branch).
+
+### Stripe Provider Service
+
+**Purpose:** Isolate provider-specific HTTP communication and initiate Stripe Checkout Sessions.
+
+- REST request models and Checkout service orchestration.
+- Form-encoded HTTP POST requests with provider authentication.
+- Stripe-specific client and reusable HTTP integration layer using Spring RestClient.
+- Separation of request preparation and HTTP execution.
+
+**Technologies:** Java 17, Spring Boot, Spring RestClient, Stripe API, Maven, Lombok.
+
+**Implementation scope:** The provider's outgoing HTTP request is implemented in the integration branch. End-to-end integration with the validation service, webhook processing and production deployment are not demonstrated. The wider eight-week training scope also covers caching, Redis, inter-service communication, AWS, resilience and service discovery.
+
+## Other projects
+
+### Bazart
+
+A team-built full-stack marketplace for rare and collectible objects, with catalogue, listings, auctions, user interactions and administrative moderation.
+
+**Architecture:** Angular UI → Spring Boot REST API → PostgreSQL. A standalone Flask image-analysis prototype explores AI-generated-image detection.
+
+**Technologies:** Java, Spring Boot, Spring Security, Spring Data JPA, Angular, TypeScript, PostgreSQL, Flask, JUnit.
+
+### SchoolTracker
+
+A school transport management platform combining an administration dashboard, parent/driver mobile interfaces and real-time bus tracking.
+
+**Architecture:** Next.js admin dashboard and React Native mobile app → NestJS backend → PostgreSQL/PostGIS; Socket.IO for live updates.
+
+**Technologies:** NestJS, Next.js, React Native, Expo, TypeScript, PostgreSQL/PostGIS, Socket.IO.
+
+### Projet Water
+
+A mobile application encouraging responsible household water consumption through tracking, invoice analysis, challenges and gamification.
+
+**Architecture:** Flutter mobile app → Flask API → PostgreSQL; Firebase authentication.
+
+**Technologies:** Flutter, Dart, Python, Flask, PostgreSQL, Firebase.
+
+### SkillBridge
+
+A five-day full-stack technical-assessment prototype for teachers to manage courses and lessons and for students to consult published content and live sessions.
+
+**Architecture:** Next.js UI and API routes → authentication, business services and role/ownership checks → Prisma/PostgreSQL.
+
+**Technologies:** Next.js, React, TypeScript, Prisma, PostgreSQL, Zod, Vitest. The repository contains 104 unit test cases.
+
+### Intelligent Complaint Management
+
+A prototype that classifies customer complaints, retrieves similar cases and routes requests to automatic responses or human review.
+
+**Architecture:** incoming message → n8n classification → PostgreSQL/pgvector retrieval → response or human escalation.
+
+**Technologies:** n8n, Gemini, PostgreSQL/pgvector, Notion, Telegram.
+
+### Hotel Inventory App
+
+An Angular learning prototype for presenting room inventory, availability, filters and parent-child component interactions. Uses local sample data; no reservation backend is implemented.
+
+**Technologies:** Angular, TypeScript, Bootstrap, RxJS, Vitest.
+
+### More projects and experience
 
 - **O-Tech GaugeCore™** — industrial tank monitoring and desktop supervision.
 - **AI Interview Coach** — interview preparation and AI-assisted feedback.
-- **SearchFast / GeekFact** — local document indexing and full-text search with Java, Lucene and Tika.
+- **SearchFast / GeekFact** — local document indexing and full-text search with Java, JavaFX, Apache Lucene and Apache Tika.
 
 ## Technical toolkit
 
 | Area | Technologies |
 | :--- | :--- |
 | **Languages** | Java · Python · TypeScript · JavaScript · C# · C/C++ · Dart |
-| **Backend & APIs** | Spring Boot · NestJS · Flask · .NET · Express |
+| **Backend & APIs** | Spring Boot · Spring Security · Spring Data JPA · REST APIs · NestJS · Flask · .NET · Express |
 | **Web & mobile** | Angular · React · Next.js · React Native · Flutter |
 | **Desktop** | JavaFX · PySide6 |
 | **Data** | PostgreSQL · MySQL · SQLite · Firebase |
@@ -55,9 +118,8 @@ An eight-week software engineering training project exploring a modular payment 
 ## Engineering interests
 
 - Software architecture, Clean Architecture, SOLID and design patterns
-- REST API design, real-time communication and system integration
+- Technical integration, REST APIs and real-time systems
 - Testing, maintainability, security and deployment
-- Distributed systems, data and cloud infrastructure
 
 ## Let's connect
 
